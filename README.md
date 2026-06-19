@@ -1,13 +1,17 @@
 # Personal__Expense__Analytics
 Personal Expense Analytics
 
-Intern Information
+Intern Details
 
 Name: Bhumika Thakrani
 
+Intern ID: CITS849
+
+Organization: CODTECH IT SOLUTIONS PVT. LTD.
+
 Project Overview
 
-This project focuses on analyzing personal spending patterns using Python and data visualization techniques. The objective is to identify expense trends, major spending categories, and financial behavior through data analysis.
+This project focuses on analyzing personal spending patterns using Python and data visualization techniques. The objective is to identify major expense categories, spending trends, and financial behavior.
 
 Tools Used
 
@@ -33,8 +37,8 @@ Visualizations
 
 - Top Spending Items
 - Expense by Day
+- Category-wise Expense Analysis
 - Expense Distribution Analysis
-- Category-wise Analysis
 
 Project Files
 
@@ -45,4 +49,4 @@ Project Files
 
 Outcome
 
-The project provides meaningful insights into spending habits and helps improve budgeting and financial planning through data-driven analysis.
+The project provides insights into spending habits and helps improve budgeting and financial planning through data-driven analysis.
